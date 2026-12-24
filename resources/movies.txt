@@ -1,0 +1,175 @@
+# title | year | director(s) | genres | keywords
+# Lists are separated by semicolons. Lines starting with # are ignored.
+The Godfather|1972|Francis Ford Coppola|Crime;Drama|mafia;family;power;betrayal
+The Godfather Part II|1974|Francis Ford Coppola|Crime;Drama|mafia;family;power;immigrants
+Apocalypse Now|1979|Francis Ford Coppola|War;Drama|vietnam war;madness;journey
+Goodfellas|1990|Martin Scorsese|Crime;Drama|mafia;true story;betrayal;rise and fall
+Taxi Driver|1976|Martin Scorsese|Crime;Drama|loneliness;new york;vigilante;madness
+The Departed|2006|Martin Scorsese|Crime;Thriller|undercover;police;mafia;betrayal
+The Wolf of Wall Street|2013|Martin Scorsese|Comedy;Crime|true story;money;rise and fall
+Shutter Island|2010|Martin Scorsese|Mystery;Thriller|twist;madness;island;investigation
+Pulp Fiction|1994|Quentin Tarantino|Crime;Drama|hitman;nonlinear;dark humour
+Reservoir Dogs|1992|Quentin Tarantino|Crime;Thriller|heist;undercover;nonlinear;betrayal
+Kill Bill: Volume 1|2003|Quentin Tarantino|Action;Crime|revenge;martial arts;hitman
+Inglourious Basterds|2009|Quentin Tarantino|War;Drama|world war ii;revenge;alternate history
+Django Unchained|2012|Quentin Tarantino|Western;Drama|revenge;bounty hunter;slavery
+The Dark Knight|2008|Christopher Nolan|Action;Crime|superhero;vigilante;chaos;police
+Batman Begins|2005|Christopher Nolan|Action;Crime|superhero;vigilante;origin story
+Inception|2010|Christopher Nolan|Sci-Fi;Action;Thriller|heist;dreams;mind-bending
+Interstellar|2014|Christopher Nolan|Sci-Fi;Drama|space;time;family;survival
+Memento|2000|Christopher Nolan|Mystery;Thriller|memory;nonlinear;revenge;twist
+The Prestige|2006|Christopher Nolan|Mystery;Drama|magic;rivalry;obsession;twist
+Dunkirk|2017|Christopher Nolan|War;Drama|world war ii;survival;nonlinear
+Oppenheimer|2023|Christopher Nolan|Drama;History|true story;science;world war ii
+Schindler's List|1993|Steven Spielberg|Drama;History|world war ii;holocaust;true story
+Saving Private Ryan|1998|Steven Spielberg|War;Drama|world war ii;rescue;brotherhood
+Jurassic Park|1993|Steven Spielberg|Adventure;Sci-Fi|dinosaurs;survival;island;science
+Jaws|1975|Steven Spielberg|Thriller;Adventure|shark;survival;small town;creature
+E.T. the Extra-Terrestrial|1982|Steven Spielberg|Family;Sci-Fi|aliens;friendship;childhood
+Raiders of the Lost Ark|1981|Steven Spielberg|Adventure;Action|treasure;archaeology;quest
+Catch Me If You Can|2002|Steven Spielberg|Crime;Drama|true story;con artist;cat and mouse
+Minority Report|2002|Steven Spielberg|Sci-Fi;Thriller|future;police;on the run
+Alien|1979|Ridley Scott|Horror;Sci-Fi|space;aliens;survival;creature
+Blade Runner|1982|Ridley Scott|Sci-Fi;Thriller|artificial intelligence;dystopia;identity;future
+Gladiator|2000|Ridley Scott|Action;Drama|revenge;ancient rome;slavery
+The Martian|2015|Ridley Scott|Sci-Fi;Adventure|space;survival;science;rescue
+Aliens|1986|James Cameron|Action;Sci-Fi|space;aliens;survival;creature
+The Terminator|1984|James Cameron|Sci-Fi;Action|artificial intelligence;time travel;on the run
+Terminator 2: Judgment Day|1991|James Cameron|Sci-Fi;Action|artificial intelligence;time travel;future
+Titanic|1997|James Cameron|Romance;Drama|ship;disaster;class divide;doomed love
+Avatar|2009|James Cameron|Sci-Fi;Adventure|aliens;nature;colonialism
+The Matrix|1999|Lana Wachowski;Lilly Wachowski|Sci-Fi;Action|artificial intelligence;dystopia;mind-bending;martial arts
+Blade Runner 2049|2017|Denis Villeneuve|Sci-Fi;Drama|artificial intelligence;dystopia;identity;future
+Arrival|2016|Denis Villeneuve|Sci-Fi;Drama|aliens;time;language;grief
+Dune|2021|Denis Villeneuve|Sci-Fi;Adventure|desert;prophecy;power;colonialism
+Sicario|2015|Denis Villeneuve|Crime;Thriller|drug cartel;police;moral ambiguity
+Prisoners|2013|Denis Villeneuve|Crime;Thriller|kidnapping;investigation;family;moral ambiguity
+Ex Machina|2014|Alex Garland|Sci-Fi;Thriller|artificial intelligence;isolation;identity
+Her|2013|Spike Jonze|Romance;Sci-Fi|artificial intelligence;loneliness;future
+2001: A Space Odyssey|1968|Stanley Kubrick|Sci-Fi;Adventure|space;artificial intelligence;mind-bending
+The Shining|1980|Stanley Kubrick|Horror;Drama|madness;isolation;haunted house;family
+A Clockwork Orange|1971|Stanley Kubrick|Crime;Sci-Fi|dystopia;violence;free will
+Full Metal Jacket|1987|Stanley Kubrick|War;Drama|vietnam war;dehumanisation;military training
+Star Wars: A New Hope|1977|George Lucas|Sci-Fi;Adventure|space;rebellion;quest;chosen one
+The Empire Strikes Back|1980|Irvin Kershner|Sci-Fi;Adventure|space;rebellion;twist;chosen one
+The Lord of the Rings: The Fellowship of the Ring|2001|Peter Jackson|Fantasy;Adventure|quest;magic;friendship;epic battle
+The Lord of the Rings: The Two Towers|2002|Peter Jackson|Fantasy;Adventure|quest;magic;friendship;epic battle
+The Lord of the Rings: The Return of the King|2003|Peter Jackson|Fantasy;Adventure|quest;magic;friendship;epic battle
+Harry Potter and the Philosopher's Stone|2001|Chris Columbus|Fantasy;Family|magic;school;friendship;chosen one
+Harry Potter and the Prisoner of Azkaban|2004|Alfonso Cuarón|Fantasy;Family|magic;school;friendship;time travel
+Children of Men|2006|Alfonso Cuarón|Sci-Fi;Thriller|dystopia;future;on the run
+Gravity|2013|Alfonso Cuarón|Sci-Fi;Thriller|space;survival;isolation;grief
+Pan's Labyrinth|2006|Guillermo del Toro|Fantasy;Drama|fairy tale;childhood;fascism;creature
+The Shape of Water|2017|Guillermo del Toro|Fantasy;Romance|creature;cold war;loneliness
+The Princess Bride|1987|Rob Reiner|Fantasy;Comedy;Romance|fairy tale;quest;revenge
+When Harry Met Sally...|1989|Rob Reiner|Romance;Comedy|friendship;new york;love story
+Stand by Me|1986|Rob Reiner|Drama;Adventure|friendship;coming of age;childhood;small town
+Back to the Future|1985|Robert Zemeckis|Sci-Fi;Comedy;Adventure|time travel;high school;family
+Forrest Gump|1994|Robert Zemeckis|Drama;Romance|vietnam war;life story;love story
+Cast Away|2000|Robert Zemeckis|Drama;Adventure|survival;island;isolation
+The Shawshank Redemption|1994|Frank Darabont|Drama;Crime|prison;hope;friendship;injustice
+The Green Mile|1999|Frank Darabont|Drama;Fantasy|prison;injustice;supernatural
+Fight Club|1999|David Fincher|Drama;Thriller|twist;identity;consumerism;violence
+Se7en|1995|David Fincher|Crime;Thriller|serial killer;investigation;police
+Zodiac|2007|David Fincher|Crime;Mystery|serial killer;investigation;true story;obsession
+Gone Girl|2014|David Fincher|Mystery;Thriller|marriage;twist;investigation
+The Social Network|2010|David Fincher|Drama|true story;technology;betrayal;money
+The Silence of the Lambs|1991|Jonathan Demme|Crime;Thriller;Horror|serial killer;investigation;cat and mouse
+No Country for Old Men|2007|Joel Coen;Ethan Coen|Crime;Thriller|hitman;money;cat and mouse;desert
+Fargo|1996|Joel Coen;Ethan Coen|Crime;Comedy|kidnapping;dark humour;police;small town
+The Big Lebowski|1998|Joel Coen;Ethan Coen|Comedy;Crime|kidnapping;dark humour;mistaken identity
+Heat|1995|Michael Mann|Crime;Action|heist;police;cat and mouse
+Ocean's Eleven|2001|Steven Soderbergh|Crime;Comedy|heist;con artist;ensemble
+The Usual Suspects|1995|Bryan Singer|Crime;Mystery|twist;heist;con artist;nonlinear
+L.A. Confidential|1997|Curtis Hanson|Crime;Mystery|police;corruption;investigation;los angeles
+Chinatown|1974|Roman Polanski|Mystery;Crime|corruption;investigation;los angeles
+Knives Out|2019|Rian Johnson|Mystery;Comedy|whodunit;family;investigation;class divide
+Parasite|2019|Bong Joon Ho|Thriller;Drama|class divide;family;con artist;dark humour
+Memories of Murder|2003|Bong Joon Ho|Crime;Mystery|serial killer;investigation;true story;police
+Snowpiercer|2013|Bong Joon Ho|Sci-Fi;Action|dystopia;class divide;rebellion;train
+Oldboy|2003|Park Chan-wook|Thriller;Mystery|revenge;twist;isolation
+The Handmaiden|2016|Park Chan-wook|Romance;Thriller|con artist;twist;forbidden love
+Psycho|1960|Alfred Hitchcock|Horror;Thriller|serial killer;twist;motel
+Vertigo|1958|Alfred Hitchcock|Mystery;Romance|obsession;identity;twist
+Rear Window|1954|Alfred Hitchcock|Mystery;Thriller|voyeurism;whodunit;new york
+North by Northwest|1959|Alfred Hitchcock|Thriller;Adventure|mistaken identity;spy;on the run
+Get Out|2017|Jordan Peele|Horror;Thriller|racism;twist;social commentary
+Hereditary|2018|Ari Aster|Horror;Drama|grief;family;supernatural
+Midsommar|2019|Ari Aster|Horror;Drama|cult;grief;relationship breakdown
+The Exorcist|1973|William Friedkin|Horror|possession;supernatural;faith
+The Sixth Sense|1999|M. Night Shyamalan|Horror;Mystery|ghosts;twist;supernatural;childhood
+A Quiet Place|2018|John Krasinski|Horror;Sci-Fi|creature;survival;family
+The Thing|1982|John Carpenter|Horror;Sci-Fi|aliens;isolation;creature;paranoia
+Halloween|1978|John Carpenter|Horror;Thriller|slasher;small town;babysitter
+Scream|1996|Wes Craven|Horror;Mystery|slasher;whodunit;high school
+Spirited Away|2001|Hayao Miyazaki|Animation;Fantasy;Family|magic;coming of age;spirits
+My Neighbor Totoro|1988|Hayao Miyazaki|Animation;Fantasy;Family|childhood;nature;spirits
+Princess Mononoke|1997|Hayao Miyazaki|Animation;Fantasy;Adventure|nature;spirits;epic battle
+Howl's Moving Castle|2004|Hayao Miyazaki|Animation;Fantasy;Romance|magic;love story;curse
+Grave of the Fireflies|1988|Isao Takahata|Animation;War;Drama|world war ii;childhood;survival;family
+Your Name|2016|Makoto Shinkai|Animation;Romance;Fantasy|body swap;time;love story
+Akira|1988|Katsuhiro Otomo|Animation;Sci-Fi|dystopia;future;superpowers;rebellion
+Toy Story|1995|John Lasseter|Animation;Family;Comedy|toys;friendship;rivalry
+Finding Nemo|2003|Andrew Stanton|Animation;Family;Adventure|ocean;family;rescue
+WALL-E|2008|Andrew Stanton|Animation;Family;Sci-Fi|artificial intelligence;space;love story;consumerism
+Up|2009|Pete Docter|Animation;Family;Adventure|grief;friendship;quest
+Inside Out|2015|Pete Docter|Animation;Family;Comedy|emotions;coming of age;childhood
+The Incredibles|2004|Brad Bird|Animation;Family;Action|superhero;family;superpowers
+Ratatouille|2007|Brad Bird|Animation;Family;Comedy|cooking;ambition;paris
+Coco|2017|Lee Unkrich|Animation;Family;Fantasy|music;family;ghosts
+The Lion King|1994|Roger Allers;Rob Minkoff|Animation;Family;Musical|family;betrayal;coming of age
+Beauty and the Beast|1991|Gary Trousdale;Kirk Wise|Animation;Family;Musical;Romance|fairy tale;curse;love story
+Shrek|2001|Andrew Adamson;Vicky Jenson|Animation;Family;Comedy|fairy tale;quest;love story
+Spider-Man: Into the Spider-Verse|2018|Bob Persichetti;Peter Ramsey;Rodney Rothman|Animation;Action|superhero;multiverse;coming of age;origin story
+Iron Man|2008|Jon Favreau|Action;Sci-Fi|superhero;origin story;technology
+The Avengers|2012|Joss Whedon|Action;Sci-Fi|superhero;aliens;ensemble
+Black Panther|2018|Ryan Coogler|Action;Sci-Fi|superhero;power;technology
+Mad Max: Fury Road|2015|George Miller|Action;Sci-Fi|dystopia;desert;rebellion;chase
+Die Hard|1988|John McTiernan|Action;Thriller|hostages;police;los angeles
+Predator|1987|John McTiernan|Action;Sci-Fi|aliens;survival;creature
+John Wick|2014|Chad Stahelski|Action;Thriller|hitman;revenge;grief
+Casino Royale|2006|Martin Campbell|Action;Thriller|spy;gambling;origin story;betrayal
+Everything Everywhere All at Once|2022|Daniel Kwan;Daniel Scheinert|Sci-Fi;Comedy;Action|multiverse;family;martial arts;mind-bending
+Crouching Tiger, Hidden Dragon|2000|Ang Lee|Action;Romance|martial arts;forbidden love;honour
+Brokeback Mountain|2005|Ang Lee|Romance;Drama|forbidden love;doomed love
+Seven Samurai|1954|Akira Kurosawa|Action;Drama|samurai;honour;epic battle
+Rashomon|1950|Akira Kurosawa|Crime;Mystery|samurai;nonlinear;moral ambiguity
+The Good, the Bad and the Ugly|1966|Sergio Leone|Western;Adventure|treasure;bounty hunter;desert
+Once Upon a Time in the West|1968|Sergio Leone|Western;Drama|revenge;train;desert
+Unforgiven|1992|Clint Eastwood|Western;Drama|revenge;bounty hunter;violence
+Million Dollar Baby|2004|Clint Eastwood|Drama;Sport|boxing;mentor;ambition
+Rocky|1976|John G. Avildsen|Drama;Sport|boxing;underdog;love story
+Whiplash|2014|Damien Chazelle|Drama;Music|music;obsession;mentor;ambition
+La La Land|2016|Damien Chazelle|Musical;Romance|music;ambition;love story;los angeles
+Singin' in the Rain|1952|Stanley Donen;Gene Kelly|Musical;Comedy;Romance|music;hollywood;love story
+The Wizard of Oz|1939|Victor Fleming|Musical;Fantasy;Family|magic;quest;friendship
+Casablanca|1942|Michael Curtiz|Romance;Drama|world war ii;doomed love;love story
+Amélie|2001|Jean-Pierre Jeunet|Romance;Comedy|paris;loneliness;love story
+Before Sunrise|1995|Richard Linklater|Romance;Drama|love story;conversation;strangers
+Boyhood|2014|Richard Linklater|Drama|coming of age;family;childhood
+In the Mood for Love|2000|Wong Kar-wai|Romance;Drama|forbidden love;loneliness;marriage
+Eternal Sunshine of the Spotless Mind|2004|Michel Gondry|Romance;Sci-Fi|memory;mind-bending;relationship breakdown
+Pride & Prejudice|2005|Joe Wright|Romance;Drama|class divide;love story;marriage
+Little Women|2019|Greta Gerwig|Drama;Romance|family;coming of age;ambition
+Lady Bird|2017|Greta Gerwig|Comedy;Drama|coming of age;high school;family
+Groundhog Day|1993|Harold Ramis|Comedy;Fantasy;Romance|time loop;small town;love story
+The Truman Show|1998|Peter Weir|Comedy;Drama|identity;voyeurism;free will
+Dead Poets Society|1989|Peter Weir|Drama|school;mentor;coming of age
+Good Will Hunting|1997|Gus Van Sant|Drama|mentor;friendship;genius
+A Beautiful Mind|2001|Ron Howard|Drama|true story;genius;madness;marriage
+Apollo 13|1995|Ron Howard|Drama;History|space;true story;survival;rescue
+The Grand Budapest Hotel|2014|Wes Anderson|Comedy;Adventure|ensemble;friendship;fascism;on the run
+Moonrise Kingdom|2012|Wes Anderson|Comedy;Romance|childhood;coming of age;island;on the run
+Monty Python and the Holy Grail|1975|Terry Gilliam;Terry Jones|Comedy;Fantasy|quest;absurd;parody
+Airplane!|1980|Jim Abrahams;David Zucker;Jerry Zucker|Comedy|absurd;parody;disaster
+Hot Fuzz|2007|Edgar Wright|Comedy;Action|police;small town;parody;cult
+Shaun of the Dead|2004|Edgar Wright|Comedy;Horror|zombies;parody;friendship
+12 Angry Men|1957|Sidney Lumet|Drama;Crime|courtroom;injustice;moral ambiguity
+To Kill a Mockingbird|1962|Robert Mulligan|Drama;Crime|courtroom;racism;childhood;injustice
+12 Years a Slave|2013|Steve McQueen|Drama;History|slavery;true story;racism;injustice
+City of God|2002|Fernando Meirelles;Kátia Lund|Crime;Drama|gangs;coming of age;violence
+Life Is Beautiful|1997|Roberto Benigni|Comedy;Drama;War|holocaust;world war ii;family
+The Pianist|2002|Roman Polanski|Drama;War|holocaust;world war ii;music;true story;survival
+1917|2019|Sam Mendes|War;Drama|world war i;journey;brotherhood
+American Beauty|1999|Sam Mendes|Drama|marriage;consumerism;suburbia
+Skyfall|2012|Sam Mendes|Action;Thriller|spy;revenge;betrayal
